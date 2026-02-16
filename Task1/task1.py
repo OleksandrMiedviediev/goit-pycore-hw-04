@@ -1,7 +1,5 @@
 from pathlib import Path
 
-path = Path('developers_salary.txt')
-
 def total_salary(path):
     total_salary_amount = 0
     developer_count = 0
@@ -23,5 +21,6 @@ def total_salary(path):
     except Exception as err:
         print(f"Possible file format error: {err}")
         return 0, 0
-total, average = total_salary(path)
+    
+total, average = total_salary("Task1/developers_salary.txt")
 print(f"Загальна сума заробітної плати: {total}, Середня заробітна плата: {average}")
